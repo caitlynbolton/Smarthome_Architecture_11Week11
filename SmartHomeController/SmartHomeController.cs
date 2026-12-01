@@ -20,7 +20,7 @@ namespace SmartHomeController
         {
             if (device == null)
             {
-                throw new ArgumentNullException(nameof(device));
+                throw new ArgumentNullException(nameof(device)); 
             }
 
             if (HasDevice(device.DeviceID))
@@ -306,7 +306,7 @@ namespace SmartHomeController
 
 
         // Main controlling logic
-        static void Main(string[] args)
+        static void Main(string[] args) 
         {
             try
             {
